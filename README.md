@@ -22,4 +22,6 @@ You can find my projects [here](https://dexrn.me/Projects).
   </a>
 </div>
 
+![](https://komarev.com/ghpvc/?username=DexrnZacAttack&color=ff69b4)
+
 [![DexrnZacAttack](https://github-stats-extended.vercel.app/api?username=DexrnZacAttack&theme=transparent)](https://github.com/stats-organization/github-stats-extended)
