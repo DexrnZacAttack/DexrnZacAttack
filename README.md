@@ -25,3 +25,5 @@ You can find my projects [here](https://dexrn.me/Projects).
 ![](https://komarev.com/ghpvc/?username=DexrnZacAttack&color=ff69b4)
 
 [![DexrnZacAttack](https://github-stats-extended.vercel.app/api?username=DexrnZacAttack&theme=transparent)](https://github.com/stats-organization/github-stats-extended)
+![](
+https://github-readme-stats.hackclub.dev/api/wakatime?username=38094&api_domain=hackatime.hackclub.com&theme=rose&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8)
